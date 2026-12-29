@@ -1,0 +1,13 @@
+{
+	"name": "agent-bridge",
+	"private": true,
+	"type": "module",
+	"devDependencies": {
+		"@eslint/js": "catalog:",
+		"@types/node": "catalog:",
+		"eslint": "catalog:",
+		"globals": "catalog:",
+		"typescript": "catalog:",
+		"typescript-eslint": "catalog:"
+	}
+}

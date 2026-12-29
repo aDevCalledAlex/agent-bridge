@@ -1,0 +1,26 @@
+version: '3'
+
+includes:
+  vite:
+    taskfile: ../../scripts/Taskfile.vite.yaml
+    flatten: true
+
+tasks:
+  default:
+    cmds:
+      - task --list
+    silent: true
+
+  check:
+    desc: Type-check, lint, and test agent-bridge
+    deps: [ensure-deps]
+    cmds:
+      - pnpm exec tsc --noEmit
+      - pnpm exec eslint src
+      - node --test src/*.test.ts
+
+  lint:
+    desc: Lint agent-bridge
+    deps: [ensure-deps]
+    cmds:
+      - pnpm exec eslint src
